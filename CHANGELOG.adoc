@@ -3,6 +3,7 @@
 == 2026-12-05
 
 * Renamed for FreeCLI: OpenShellOrg is now FreeCLI (freecli.org) and open-shell is now Plus Shell (`plush`); links point to github.com/FreeCLI and docs.freecli.org.
+* CI runs macOS on `macos-latest`. The `macos-14` label no longer has a runner.
 
 == 2026-11-15
 
