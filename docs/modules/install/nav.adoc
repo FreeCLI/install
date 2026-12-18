@@ -1,1 +1,2 @@
 * xref:index.adoc[install]
+* xref:changelog.adoc[Changelog]
